@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #300000, #8b0000, #ff1744);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 40px 25px;
+    border-radius: 25px;
+    border: 2px solid #ff4d6d;
+    box-shadow: 0 0 30px #ff1744;
+    max-width: 650px;
+    width: 100%;
+}
+
+h1 {
+    color: #ffccd5;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 45px;
+    color: #ff4d6d;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px red;
+}
+
+.message {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.cake {
+    font-size: 70px;
+    margin: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+h3 {
+    margin: 20px 0;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countdown div {
+    background: #b30024;
+    padding: 20px 15px;
+    border-radius: 15px;
+    min-width: 100px;
+    box-shadow: 0 0 15px #ff4d6d;
+}
+
+.countdown span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.countdown p {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.date {
+    color: #ffb3c1;
+    font-size: 22px;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #ffc0cb;
+}
+
+.hearts {
+    position: fixed;
+    top: 15px;
+    font-size: 25px;
+    animation: float 3s infinite alternate;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(20px);
+    }
+}
+
+@media (max-width: 450px) {
+    h2 {
+        font-size: 35px;
+    }
+
+    .countdown {
+        gap: 10px;
+    }
+
+    .countdown div {
+        min-width: 75px;
+        padding: 15px 8px;
+    }
+
+    .countdown span {
+        font-size: 25px;
+    }
+}
